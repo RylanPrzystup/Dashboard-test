@@ -1,0 +1,167 @@
+  *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        body{
+            background-color:rgba(53, 53, 32, 0.475);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header{
+            background-color: rgba(53, 53, 32, 0.475);
+            flex: 0 0 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+        }
+
+        p, h2{
+            padding:5px;
+        }
+
+        main{
+            background-color: rgb(104, 202, 248);
+            flex: 1 1 auto;
+            min-height: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        nav{
+            background-color: rgba(56, 56, 37, 0.315);
+            flex: 0 1 250px;
+            min-height:  500px;
+            display: flex;
+            text-decoration: none;
+            justify-content: center;
+            list-style-type: none;
+        }
+
+        ul{
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            gap: 40px;
+            font-size: 2rem;
+            font-weight: 200;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .mainsection{
+            background-color: rgba(211, 211, 211, 0.781);
+            flex: 1 1 400px;
+            flex-direction: column;
+            justify-content: center;
+            align-content: center;
+        }
+
+        .section1{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .smallbox{
+            width: 200px;
+            height: 75px;
+            background-color: white;
+            /* align-items: center; */
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 1px 1px 3px black;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            gap: 10px;
+        }
+
+        .section2{
+            flex-direction: row;
+            display: flex;
+            justify-content: space-evenly;
+            gap: 20px;
+        }
+
+        .topproductsbox{
+            height: 250px;
+            width: 300px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 1px 1px 3px 1px black;
+            
+            gap: 10px;
+            margin: 10px ;
+        }
+
+        .graphbox{
+            display: flex;
+            width: 600px;
+            height: 250px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 1px 1px 3px 1px black;
+            gap: 10px;
+            margin: 10px ;
+            flex-direction: column;
+            
+        }
+
+        .graphph{
+            height: 190px;
+            width: 570px;
+            background: linear-gradient(45deg, rgb(0, 187, 0), rgb(44, 44, 255));
+            margin: auto auto;
+            border-radius: 10px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+
+        }
+
+        .section3{
+            flex-direction: row;
+            
+        }   
+        
+        .recentordersboxes{
+            width: 1200px;
+            height: 200px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 1px 1px 3px 1px black;
+            margin: 10px ;
+            margin-left: 45px ;
+
+        
+        }
+
+        .bsbox, .tproducts, .tproductshead{
+            display: flex;
+            justify-content: space-between;
+            border-top: gray 1px solid;
+            padding: 5px;
+        }
+
+        footer{
+            background-color: rgba(53, 53, 32, 0.475);
+            flex: 0 0 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        footer, header{
+            color: white;
+        }
+
+        .money{
+            color: rgb(1, 145, 1);
+        }
+
+        .tproductshead{
+        background-color: lightgray;
+        }
